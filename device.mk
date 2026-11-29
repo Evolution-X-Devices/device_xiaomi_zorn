@@ -28,6 +28,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/hal_uuid_map.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hal_uuid_map_zorn.xml
 
+PRODUCT_PACKAGES += \
+    android.hardware.security.keymint3-service.strongbox.nxp
+
+PRODUCT_SOONG_NAMESPACES += \
+    hardware/nxp/keymint/generic
+
 # Overlays
 PRODUCT_PACKAGES += \
     ApertureOverlayZorn \
