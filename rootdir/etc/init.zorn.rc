@@ -80,11 +80,11 @@ service vendor.audio-hal /vendor/bin/hw/android.hardware.audio.service
     socket audio_us_socket_0 seqpacket 0666 system system
     onrestart restart audioserver
 
-service vendor.sensors-hal-multihal /vendor/bin/hw/android.hardware.sensors-service.multihal
+service vendor.sensors-hal-multihal /vendor/bin/hw/android.hardware.sensors-service.xiaomi-multihal
     override
     class hal
     user system
-    group system wakelock context_hub input uhid
+    group system wakelock context_hub input uhid audio
     task_profiles ServiceCapacityLow
     socket audio_us_socket_1 seqpacket 0666 system system
     capabilities BLOCK_SUSPEND
