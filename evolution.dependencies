@@ -1,6 +1,18 @@
 [
   {
-    "repository": "android_device_xiaomi_sm8650-common",
+    "repository": "device_xiaomi_sm8650-common",
     "target_path": "device/xiaomi/sm8650-common"
+  },
+  {
+    "repository": "vendor_xiaomi_zorn",
+    "target_path": "vendor/xiaomi/zorn"
+  },
+  {
+    "repository": "device_xiaomi_zorn-miuicamera",
+    "target_path": "device/xiaomi/zorn-miuicamera"
+  },
+  {
+    "repository": "vendor_xiaomi_zorn-miuicamera",
+    "target_path": "vendor/xiaomi/zorn-miuicamera"
   }
 ]
