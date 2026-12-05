@@ -15,7 +15,7 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 $(call inherit-product, device/xiaomi/zorn/device.mk)
 
 # Evolution X
-EVO_BUILD_TYPE := Unofficial
+EVO_BUILD_TYPE := Official
 WITH_GMS := true
 TARGET_INCLUDE_BOOT_ANIMATIONS := true
 TARGET_SCREEN_WIDTH := 1440
