@@ -59,6 +59,12 @@ PRODUCT_SOONG_NAMESPACES += \
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/xiaomi/sm8650-common/common.mk)
 
+# Touch
+PRODUCT_PACKAGES += \
+    vendor.lineage.touch-service.xiaomi
+
+$(call soong_config_set,XIAOMI_TOUCH,HIGH_TOUCH_POLLING_PATH,/sys/devices/virtual/touch/touch_dev/bump_sample_rate)
+
 # Vibrator
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/vibrator/primitive_effect_0.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/primitive_effect_0.bin \
