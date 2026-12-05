@@ -25,6 +25,7 @@ odm/etc/backend_conf.xml
 
 # Audio firmware
 odm/firmware/aw882xx_acf.bin
+odm/firmware/sipa.bin
 
 # Audio libraries
 odm/etc/audio/mis_head.bin
@@ -41,7 +42,9 @@ odm/etc/audio/misound_res_spk_power_video.bin
 odm/etc/audio/misound_res_spk_power_video_powersave.bin
 odm/etc/audio/misoundsa_spk_config.bin
 odm/etc/init/init.cirrus.rc
+odm/etc/init/init.sia91xx.rc
 odm/lib64/libawcal.so
+odm/lib64/libsiaalgocal.so
 
 # Contexthub
 odm/etc/init/android.hardware.contexthub-service.qmi.rc
@@ -190,6 +193,7 @@ odm/etc/audio/sku_pineapple/IRS/mixer_paths_overlay_dynamic.xml
 odm/etc/audio/sku_pineapple/IRS/mixer_paths_overlay_static.xml
 odm/etc/audio/sku_pineapple/IRS/mixer_paths_pineapple_mtp.xml
 odm/etc/audio/sku_pineapple/IRS/resourcemanager_pineapple_mtp.xml
+odm/etc/audio/sku_pineapple/mixer_paths_overlay_static.xml
 odm/etc/audio/sku_pineapple/mixer_paths_pineapple_mtp.xml
 odm/etc/audio/sku_pineapple/resourcemanager_pineapple_mtp.xml
 
