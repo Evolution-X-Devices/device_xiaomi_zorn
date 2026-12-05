@@ -6,3 +6,6 @@
 # Fingerprint
 /dev/xiaomi-fp u:object_r:vendor_fingerprint_device:s0
 /mnt/vendor/persist/fingerprint(/.*)? u:object_r:vendor_fingerprint_data_file:s0
+
+# Touch
+/vendor/bin/hw/vendor\.lineage\.touch-service\.xiaomi u:object_r:hal_lineage_touch_default_exec:s0
