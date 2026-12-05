@@ -75,5 +75,8 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 # Camera
 -include device/xiaomi/zorn-miuicamera/BoardConfig.mk
 
+# Split blobs
+$(shell $(DEVICE_PATH)/split-blobs.sh --join)
+
 # Include the proprietary files BoardConfig.
 include vendor/xiaomi/zorn/BoardConfigVendor.mk
