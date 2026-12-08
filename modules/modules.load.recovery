@@ -193,3 +193,11 @@ msm_ext_display.ko
 sync_fence.ko
 msm_hw_fence.ko
 msm-mmrm.ko
+xiaomi_touch.ko
+focaltech_touch.ko
+q6_pdr_dlkm.ko
+q6_notifier_dlkm.ko
+snd_event_dlkm.ko
+gpr_dlkm.ko
+spf_core_dlkm.ko
+adsp_loader_dlkm.ko
