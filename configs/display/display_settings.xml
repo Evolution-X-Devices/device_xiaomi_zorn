@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<display-settings>
+    <config identifier="0" />
+    <!-- Default to FHD+ like stock (persist.sys.miui_resolution=1080,2400,420);
+         the panel stays QHD+ natively. -->
+    <display name="local:4630946540531149187"
+             forcedWidth="1080"
+             forcedHeight="2400"
+             forcedDensity="420" />
+</display-settings>
