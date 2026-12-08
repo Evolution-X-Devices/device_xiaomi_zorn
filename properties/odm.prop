@@ -5,6 +5,7 @@ ro.vendor.audio.camera.loopback.support=false
 ro.vendor.audio.crscallvolume.support=false
 ro.vendor.audio.elus.enable=true
 ro.vendor.audio.record.customized.support=true
+ro.vendor.audio.triplemic.support=true
 ro.vendor.soundtrigger.dfs.support=1
 vendor.audio.compress_capture.aac.cut_off_freq=24000
 vendor.audio.cpu.sched=31
