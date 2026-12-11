@@ -1,4 +1,4 @@
-# All unpinned firmware below are extracted from zorn OS3.0.304.0.WOKMIXM - zorn_global-ota_full-OS3.0.304.0.WOKMIXM
+# All unpinned firmware below are extracted from zorn OS4.0.2.0.XOKMIXM - zorn_global-ota_full-OS4.0.2.0.XOKMIXM
 
 abl.img;AB
 aop.img;AB
