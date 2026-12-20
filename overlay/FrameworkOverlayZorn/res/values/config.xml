@@ -626,9 +626,6 @@
          non-zero. -->
     <integer name="config_defaultPeakRefreshRate">120</integer>
 
-    <!-- Whether the device enable the standalone (SA) mode of burn-in protection -->
-    <bool name="config_enableBurnInProtection">true</bool>
-
     <!-- Whether the device supports fingerprint unlock while the screen is off -->
     <bool name="config_screen_off_udfps_enabled">true</bool>
 
