@@ -34,8 +34,8 @@ PRODUCT_SYSTEM_NAME := zorn_global
 PRODUCT_SYSTEM_DEVICE := zorn
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="zorn_global-user 16 BP2A.250605.031.A3 16OS3.1.261022.200509756.QCPEGL.S release-keys" \
-    BuildFingerprint=POCO/zorn_global/zorn:16/BP2A.250605.031.A3/16OS3.1.261022.200509756.QCPEGL.S:user/release-keys \
+    BuildDesc="zorn_global-user 17 CP2A.260605.016 17OS4.0.261120.160011026.QCPEGL.S release-keys" \
+    BuildFingerprint=POCO/zorn_global/zorn:17/CP2A.260605.016/17OS4.0.261120.160011026.QCPEGL.S:user/release-keys \
     DeviceName=$(PRODUCT_SYSTEM_DEVICE) \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
