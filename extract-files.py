@@ -88,10 +88,7 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
-    (
-        'odm/lib64/camera/plugins/com.xiaomi.plugin.anchor.so',
-        'odm/lib64/com.qti.feature2.anchorsync.so',
-    ): blob_fixup()
+    'odm/lib64/camera/plugins/com.xiaomi.plugin.anchor.so': blob_fixup()
         .replace_needed(
             'libtinyxml2.so',
             'libtinyxml2-v34.so'
@@ -121,14 +118,6 @@ blob_fixups: blob_fixups_user_type = {
     ),
     'odm/lib64/hw/camera.xiaomi.so': blob_fixup()
         .add_needed('libprocessgroup_shim.so')
-        .replace_needed(
-            'android.hardware.graphics.allocator-V1-ndk.so',
-            'android.hardware.graphics.allocator-V2-ndk.so'
-        )
-        .replace_needed(
-            'libtinyxml2.so',
-            'libtinyxml2-v34.so'
-        )
         .call(
             blob_fixup_graphic_buffer_size,
             [
