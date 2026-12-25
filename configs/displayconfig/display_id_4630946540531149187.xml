@@ -22,9 +22,9 @@
         <transitionPoint>0.249908436</transitionPoint>
         <minimumLux>6001</minimumLux>
         <timing>
-            <timeWindowSecs>0</timeWindowSecs>
-            <timeMaxSecs>0</timeMaxSecs>
-            <timeMinSecs>0</timeMinSecs>
+            <timeWindowSecs>3600</timeWindowSecs>
+            <timeMaxSecs>3600</timeMaxSecs>
+            <timeMinSecs>60</timeMinSecs>
         </timing>
         <thermalStatusLimit>severe</thermalStatusLimit>
         <allowInLowPowerMode>false</allowInLowPowerMode>
